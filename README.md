@@ -34,6 +34,7 @@ https://raw.githubusercontent.com/Wangsc1/inspector/main/netdebug.user.js
 
 ## 更新记录
 
+- 2.9.6：移除 `@inject-into` 元数据头与头部后注释，保持与旧版 Scripting 解析器兼容（有 `@grant` 时默认仍在内容世界运行）。
 - 2.9.5：Cookies 面板隔离至扩展内容世界的闭合 Shadow DOM，防止网页脚本读取 `HttpOnly` Cookie；移除无域名限制的 `cf_clearance` 查询；修复沙箱页面启动报错、悬浮按钮重置跳回右下角与刷新并发竞态，请求头按路径长度降序排列。
 - 2.9.4：Cookies 页签移到 Console 左边。
 - 2.9.3：移除「App内操作」按钮。

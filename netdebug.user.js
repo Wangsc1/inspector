@@ -1,11 +1,10 @@
 // ==UserScript==
 // @name         开发者工具 (Eruda)
 // @namespace    openbear.netdebug
-// @version      2.9.5
+// @version      2.9.6
 // @description  Safari 轻量开发者工具（不等同 Chrome DevTools）：Cookies / Console / Elements / Network / Resources / Sources / Info / Snippets
 // @match        *://*/*
 // @run-at       document-start
-// @inject-into  content
 // @noframes
 // @homepageURL   https://github.com/Wangsc1/inspector
 // @updateURL     https://raw.githubusercontent.com/Wangsc1/inspector/main/netdebug.user.js
@@ -16,8 +15,6 @@
 // @grant        GM.cookie
 // @connect      *
 // ==/UserScript==
-
-// 注：Scripting 的 Safari 扩展运行时中，@resource 拉取与 GM.cookie 均受 @connect 约束，故保留 @connect *。
 
 (async function () {
   'use strict';
