@@ -31,15 +31,3 @@ https://raw.githubusercontent.com/Wangsc1/inspector/main/netdebug.user.js
 ## 能力边界
 
 这不是 Chrome F12 的完整替代品：缺少浏览器级断点/单步、完整网络抓取、堆快照和性能火焰图。Eruda 初始化前的请求和日志可能遗漏，未对 iframe 注入。
-
-## 更新记录
-
-- 2.9.6：移除 `@inject-into` 元数据头与头部后注释，保持与旧版 Scripting 解析器兼容（有 `@grant` 时默认仍在内容世界运行）。
-- 2.9.5：Cookies 面板隔离至扩展内容世界的闭合 Shadow DOM，防止网页脚本读取 `HttpOnly` Cookie；移除无域名限制的 `cf_clearance` 查询；修复沙箱页面启动报错、悬浮按钮重置跳回右下角与刷新并发竞态，请求头按路径长度降序排列。
-- 2.9.4：Cookies 页签移到 Console 左边。
-- 2.9.3：移除「App内操作」按钮。
-- 2.9.2：悬浮按钮首次默认显示在左下角。
-- 2.9.1：补充按名称及当前标签页真实 `storeId` 查询 `cf_clearance`。
-- 2.9.0：各页签文字可原生选择和长按复制。
-- 2.8.x：`cf_clearance` 定向补查，Cookies 页签跟随深浅主题。
-- 已移除配套的 CookieReader 脚本。
