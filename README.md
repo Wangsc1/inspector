@@ -24,7 +24,7 @@ https://raw.githubusercontent.com/Wangsc1/inspector/main/netdebug.user.js
 ## 说明
 
 - 默认匹配所有网站，如只需调试特定站点，请修改 `@match`。
-- 页面 CSP 严格时 Eruda 可能无法启动，会弹出提示。
+- 页面 CSP / Trusted Types 严格拦截主世界脚本时，会自动进入内容世界兼容降级模式（保留左下角悬浮按钮，提供 Cookies / Storage / Elements / Info；页面主世界 Console / Network 不可接管）。
 - Cookie 等同登录凭证，请勿公开分享。仓库不含任何账号、Cookie 或密钥。
 - 部分网站会把登录会话绑定到登录时的 IP，导出的 Cookie 换到别的网络或服务器上可能无效。
 
